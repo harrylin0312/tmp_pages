@@ -7,7 +7,14 @@ const potluck={id:'prw6wJGJroI',duration:2026,language:'en',label:'英文',
  title:'BESTie 聚餐特輯',edition:'꼰대희 · 2026.11.21',
  subtitles:'potluck-subtitles.json',prefs:'bestie-potluck-prefs',download:'BESTie-potluck',
  note:'依原片英文字幕的時間碼翻成繁體中文。中文為機器翻譯並局部校訂。'};
-const episode=new URLSearchParams(location.search).get('episode')==='potluck'?potluck:radio;
+const youQuiz={id:'zyCROdOh4Bo',duration:1205,language:'ko',label:'韓文',
+ title:'《You Quiz》朴貞秀與 BESTie',edition:'YOU QUIZ ON THE BLOCK · EP.371',
+ subtitles:'you-quiz-subtitles.json',prefs:'bestie-you-quiz-prefs',download:'BESTie-YouQuiz-371',
+ note:'依原片韓語自動字幕翻成繁體中文，並局部校訂；語音辨識和翻譯仍可能有誤。'};
+const episodes=new Map([['radio',radio],['potluck',potluck],['you-quiz',youQuiz]]);
+const requestedEpisode=new URLSearchParams(location.search).get('episode');
+const episodeKey=episodes.has(requestedEpisode)?requestedEpisode:'radio';
+const episode=episodes.get(episodeKey);
 
 const $=id=>document.getElementById(id);let cues=[],player,ready=false,active=-1,buttons=[],query='',lastFollow=0;const {duration}=episode;const fmt=t=>`${Math.floor(Math.max(0,t)/60).toString().padStart(2,'0')}:${Math.floor(Math.max(0,t)%60).toString().padStart(2,'0')}`;
 document.title=episode.title;
@@ -22,7 +29,7 @@ $('ko').lang=episode.language;
 $('bilingual-label').textContent=episode.label+'對照';
 $('search').placeholder='搜尋中文或'+episode.label+'內容';
 for(const link of document.querySelectorAll('[data-episode]')){
- if(link.dataset.episode===(episode===potluck?'potluck':'radio'))link.setAttribute('aria-current','page');
+ if(link.dataset.episode===episodeKey)link.setAttribute('aria-current','page');
 }
 
 let prefs={};try{prefs=JSON.parse(localStorage.getItem(episode.prefs)||'{}')}catch{}
