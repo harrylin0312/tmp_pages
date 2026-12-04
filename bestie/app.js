@@ -9,8 +9,8 @@ const potluck={id:'prw6wJGJroI',duration:2026,language:'en',label:'英文',
  note:'依原片英文字幕的時間碼翻成繁體中文。中文為機器翻譯並局部校訂。'};
 const youQuiz={id:'zyCROdOh4Bo',duration:1205,language:'ko',label:'韓文',
  title:'《You Quiz》朴貞秀與 BESTie',edition:'YOU QUIZ ON THE BLOCK · EP.371',
- subtitles:'you-quiz-subtitles.json',prefs:'bestie-you-quiz-prefs',download:'BESTie-YouQuiz-371',
- note:'依原片韓語自動字幕翻成繁體中文，並局部校訂；語音辨識和翻譯仍可能有誤。'};
+ subtitles:'you-quiz-subtitles.json?v=13',prefs:'bestie-you-quiz-prefs',download:'BESTie-YouQuiz-371',
+ note:'由韓語原音另行轉錄、重建時間碼並翻成繁體中文。已校訂人名與片尾重點段落。'};
 const episodes=new Map([['radio',radio],['potluck',potluck],['you-quiz',youQuiz]]);
 const requestedEpisode=new URLSearchParams(location.search).get('episode');
 const episodeKey=episodes.has(requestedEpisode)?requestedEpisode:'radio';
