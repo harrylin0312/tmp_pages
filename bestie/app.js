@@ -13,7 +13,7 @@ const youQuiz={id:'zyCROdOh4Bo',duration:1205,language:'ko',label:'韓文',
  note:'由韓語原音另行轉錄、重建時間碼並翻成繁體中文。已校訂人名與片尾重點段落。'};
 const dahyeVlog={id:'rMsXMwR9M6Q',duration:1779,language:'ko',label:'韓文',
  title:'宋多惠日常｜好友結婚，我繼續當偶像',edition:'DAHYE · 2026.12.03',
- subtitles:'dahye-vlog-subtitles.json?v=18',prefs:'bestie-dahye-vlog-prefs',download:'DAHYE-Vlog-20261203',
+ subtitles:'dahye-vlog-subtitles.json?v=20',prefs:'bestie-dahye-vlog-prefs',download:'DAHYE-Vlog-20261203',
  note:'以上傳者提供的韓文字幕為主。已比對全片原音辨識，補譯部分原字幕未收錄的對話。'};
 const episodes=new Map([['radio',radio],['potluck',potluck],['you-quiz',youQuiz],['dahye-vlog',dahyeVlog]]);
 const requestedEpisode=new URLSearchParams(location.search).get('episode');
