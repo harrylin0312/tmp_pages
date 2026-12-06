@@ -1,12 +1,13 @@
 # BESTie 繁體中文字幕觀看頁
 
-三部影片共用同一個播放器。可從頁首或播放器齒輪選片，手機橫屏也可切換。影片透過原始 YouTube 播放器播放，本專案保存字幕與網頁程式。
+四部影片共用同一個播放器。可從頁首或播放器齒輪選片，手機橫屏也可切換。影片透過原始 YouTube 播放器播放，本專案保存字幕與網頁程式。
 
 | 影片 | 對照字幕 | 目前中文字幕來源 |
 | --- | --- | --- |
 | [SBS 電台訪談](https://harrylin0312.github.io/tmp_pages/bestie/) | 韓文 | 727 段。主要以韓語原音另行辨識、翻譯與校訂。製作期間曾取得 YouTube 自動字幕，現存紀錄不足以排除部分段落曾使用。 |
 | [《밥묵자》聚餐特輯](https://harrylin0312.github.io/tmp_pages/bestie/?episode=potluck) | 英文 | 783 段。以原片上傳者提供的英文字幕及時間碼翻譯，並局部校訂。 |
 | [《You Quiz》朴貞秀與 BESTie](https://harrylin0312.github.io/tmp_pages/bestie/?episode=you-quiz) | 韓文 | 474 段。從韓語原音用本機 Whisper 另行轉錄及對時，再翻譯為繁體中文。已校訂人名及片尾，尚未逐句聽校。 |
+| [宋多惠日常](https://harrylin0312.github.io/tmp_pages/bestie/?episode=dahye-vlog) | 韓文 | 310 段。依上傳者提供的韓文字幕與時間碼翻譯。原字幕自 1:05 起。 |
 
 ## 字幕製作與發布流程
 
@@ -38,3 +39,4 @@
 | `subtitles.json` | 電台訪談字幕 |
 | `potluck-subtitles.json` | 聚餐特輯字幕 |
 | `you-quiz-subtitles.json` | 《You Quiz》字幕 |
+| `dahye-vlog-subtitles.json` | 宋多惠日常字幕 |
