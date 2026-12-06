@@ -1,3 +1,5 @@
+> **已遷移至 TransVideo（2026-12-06）**：正式位置 [tool/bestie/transvideo](https://github.com/harrylin0312/tool/tree/main/bestie/transvideo)，[新觀看網址](https://harrylin0312.github.io/tool/bestie/transvideo/)。此目錄保留為舊版備援，直到新 GitHub Pages 實際驗證完成。下面為歷史說明，舊字幕製作流程已失效；請勿再於此目錄製作、更新或發布新字幕。新版以新專案 AGENTS.md、WORKFLOW.md 與 translation_reference.md 為準。
+
 # BESTie 繁體中文字幕觀看頁
 
 兩部影片共用同一個播放器。可從頁首或播放器齒輪選片，手機橫屏也可切換。影片透過原始 YouTube 播放器播放，本專案保存字幕與網頁程式。

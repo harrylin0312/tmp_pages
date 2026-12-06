@@ -6,12 +6,12 @@
 
 | 目錄 | 內容 |
 | --- | --- |
-| [bestie/](bestie/) | BESTie 繁體中文字幕播放器，收錄電台訪談與聚餐特輯 |
+| [TransVideo](https://harrylin0312.github.io/tool/bestie/transvideo/) | BESTie 繁體中文字幕播放器已遷至 tool/bestie/transvideo；[舊版備援](bestie/) |
 | [biology-player/](biology-player/) | 生物課程影片、繁體中文字幕、學習筆記與測驗 |
 
 在儲存庫根目錄執行 `python3 -m http.server 8765`，再開啟 http://localhost:8765/bestie/ 。
 
-BESTie 的收錄影片、字幕來源、字幕製作與發布流程，見 [BESTie 觀看頁 README](bestie/README.md)。
+BESTie 新版規範：[TransVideo README](https://github.com/harrylin0312/tool/tree/main/bestie/transvideo)。本 repo 舊版只作備援，不再更新字幕。
 
 ## GitHub Pages
 
