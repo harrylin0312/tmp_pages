@@ -7,7 +7,7 @@
 | [SBS 電台訪談](https://harrylin0312.github.io/tmp_pages/bestie/) | 韓文 | 727 段。主要以韓語原音另行辨識、翻譯與校訂。製作期間曾取得 YouTube 自動字幕，現存紀錄不足以排除部分段落曾使用。 |
 | [《밥묵자》聚餐特輯](https://harrylin0312.github.io/tmp_pages/bestie/?episode=potluck) | 英文 | 783 段。以原片上傳者提供的英文字幕及時間碼翻譯，並局部校訂。 |
 | [《You Quiz》朴貞秀與 BESTie](https://harrylin0312.github.io/tmp_pages/bestie/?episode=you-quiz) | 韓文 | 474 段。從韓語原音用本機 Whisper 另行轉錄及對時，再翻譯為繁體中文。已校訂人名及片尾，尚未逐句聽校。 |
-| [宋多惠日常](https://harrylin0312.github.io/tmp_pages/bestie/?episode=dahye-vlog) | 韓文 | 448 段。原有 310 段依上傳者的韓文字幕製作，另從全片原音轉錄比對後補譯 138 段。模型辨識不清的句子與未翻譯歌詞可能仍有空白。 |
+| [宋多惠日常](https://harrylin0312.github.io/tmp_pages/bestie/?episode=dahye-vlog) | 韓文 | 449 段。原有 310 段依上傳者的韓文字幕製作，另從全片原音轉錄比對後補譯 139 段。模型辨識不清的句子與未翻譯歌詞可能仍有空白。 |
 
 ## 字幕製作與發布流程
 
