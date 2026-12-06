@@ -1,17 +1,14 @@
 # BESTie 繁體中文字幕觀看頁
 
-四部影片共用同一個播放器。可從頁首或播放器齒輪選片，手機橫屏也可切換。影片透過原始 YouTube 播放器播放，本專案保存字幕與網頁程式。
+兩部影片共用同一個播放器。可從頁首或播放器齒輪選片，手機橫屏也可切換。影片透過原始 YouTube 播放器播放，本專案保存字幕與網頁程式。
 
 | 影片 | 對照字幕 | 目前中文字幕來源 |
 | --- | --- | --- |
 | [SBS 電台訪談](https://harrylin0312.github.io/tmp_pages/bestie/) | 韓文 | 727 段。主要以韓語原音另行辨識、翻譯與校訂。製作期間曾取得 YouTube 自動字幕，現存紀錄不足以排除部分段落曾使用。 |
 | [《밥묵자》聚餐特輯](https://harrylin0312.github.io/tmp_pages/bestie/?episode=potluck) | 英文 | 783 段。以原片上傳者提供的英文字幕及時間碼翻譯，並局部校訂。 |
-| [《You Quiz》朴貞秀與 BESTie](https://harrylin0312.github.io/tmp_pages/bestie/?episode=you-quiz) | 韓文 | 474 段。從韓語原音用本機 Whisper 另行轉錄及對時，再翻譯為繁體中文。已校訂人名及片尾，尚未逐句聽校。 |
-| [宋多惠日常](https://harrylin0312.github.io/tmp_pages/bestie/?episode=dahye-vlog) | 韓文 | 511 段。保留依上傳者韓文字幕製作的 310 段，另經兩輪全片原音辨識比對補入 201 段。可確認的對話已補譯，部分不清楚的語句標註或留白。未逐句聽校。 |
 
 ## 字幕製作與發布流程
 
-翻譯與校對請參閱 [《You Quiz》人名與術語對照表](translation_reference.md)。
 
 1. **確認字幕來源。** 優先使用可確認為人工製作的上傳者原語字幕。若使用作者提供的其他語言字幕，記錄來源語言。沒有合格字幕時從原音另行轉錄。YouTube 自動字幕與自動翻譯不得用於起稿、對時或補缺。
 2. **跑完整部原音並比對覆蓋。** 用本機 Whisper 轉錄全片。以作者字幕的文字與時間碼為主，按時間比對片頭、片尾和中間空窗，找出作者軌未收錄的對話。
@@ -47,5 +44,3 @@
 | `player-gestures.js`、`video-layout.js` | 觸控手勢與橫屏布局 |
 | `subtitles.json` | 電台訪談字幕 |
 | `potluck-subtitles.json` | 聚餐特輯字幕 |
-| `you-quiz-subtitles.json` | 《You Quiz》字幕 |
-| `dahye-vlog-subtitles.json` | 宋多惠日常字幕 |

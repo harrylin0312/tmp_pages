@@ -6,7 +6,7 @@
 
 | 目錄 | 內容 |
 | --- | --- |
-| [bestie/](bestie/) | BESTie 繁體中文字幕播放器，收錄電台訪談、聚餐特輯與《You Quiz》 |
+| [bestie/](bestie/) | BESTie 繁體中文字幕播放器，收錄電台訪談與聚餐特輯 |
 | [biology-player/](biology-player/) | 生物課程影片、繁體中文字幕、學習筆記與測驗 |
 
 在儲存庫根目錄執行 `python3 -m http.server 8765`，再開啟 http://localhost:8765/bestie/ 。
