@@ -169,11 +169,14 @@ fetch(episode.subtitles).then(r=>{if(!r.ok)throw new Error('字幕載入失敗')
 function updateVideoLayout(){
  const viewport=window.visualViewport,root=document.documentElement;
  for(const [key,value] of Object.entries({left:viewport?.offsetLeft||0,top:viewport?.offsetTop||0,width:viewport?.width||innerWidth,height:viewport?.height||innerHeight}))root.style.setProperty('--viewport-'+key,value+'px');
- const fitted=document.body.classList.contains('focus-view')||stage.classList.contains('theater')||document.fullscreenElement===stage||document.webkitFullscreenElement===stage||nativeMode;
+ const fullscreen=(document.fullscreenElement||document.webkitFullscreenElement)===stage;
+ stage.classList.toggle('browser-fullscreen',fullscreen);
+ const fitted=fullscreen||document.body.classList.contains('focus-view')||stage.classList.contains('theater')||nativeMode;
  stage.classList.toggle('fitted-video',fitted);
  if(!fitted)return;
  const rect=fitVideo(stage.clientWidth,stage.clientHeight,nativeMode?42:0);
  for(const [key,value] of Object.entries(rect))stage.style.setProperty('--video-'+key,value+'px');
+ stage.style.setProperty('--video-bottom',Math.max(0,stage.clientHeight-rect.top-rect.height)+'px');
 }
 new ResizeObserver(updateVideoLayout).observe(stage);
 for(const event of ['resize','orientationchange'])window.addEventListener(event,updateVideoLayout);

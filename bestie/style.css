@@ -134,3 +134,35 @@ body.focus-view #stage,#stage.theater{inset:auto!important;left:var(--viewport-l
 }
 
 .episode-links{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}.episode-links a{padding:6px 10px;border-radius:6px;text-decoration:none;background:#fff1}.episode-links a[aria-current=page]{background:#c7b2ff;color:#211933}
+
+/* Fullscreen uses the browser's canvas, independent of Safari's page viewport. */
+body #stage.browser-fullscreen {
+ position: fixed;
+ inset: 0 !important;
+ width: 100% !important;
+ height: 100% !important;
+ max-width: none;
+ max-height: none;
+ min-height: 0;
+ aspect-ratio: auto;
+ border: 0;
+ border-radius: 0;
+ background: #000;
+ display: block;
+}
+body #stage.fitted-video #caption {
+ bottom: max(calc(var(--video-bottom) + 16px), env(safe-area-inset-bottom));
+ max-width: min(84%, calc(var(--video-width) - 24px));
+}
+body #stage.fitted-video.controls-visible #caption {
+ bottom: calc(max(var(--video-bottom), env(safe-area-inset-bottom)) + 80px);
+}
+body #stage.fitted-video.native-mode #caption {
+ bottom: calc(max(var(--video-bottom), env(safe-area-inset-bottom)) + 60px) !important;
+}
+body #stage.fitted-video .viewer-transport {
+ padding-bottom: max(8px, calc(env(safe-area-inset-bottom) - var(--video-bottom)));
+}
+body #stage.fitted-video .viewer-top {
+ bottom: max(8px, calc(env(safe-area-inset-bottom) - var(--video-bottom)));
+}
