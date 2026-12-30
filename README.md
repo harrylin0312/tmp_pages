@@ -6,17 +6,10 @@
 
 | 目錄 | 內容 |
 | --- | --- |
-
 | [biology-player/](biology-player/) | 生物課程影片、繁體中文字幕、學習筆記與測驗 |
-
-在儲存庫根目錄執行 `python3 -m http.server 8765`，再開啟 http://localhost:8765/bestie/ 。
-
-BESTie 新版規範：[TransVideo README](https://github.com/harrylin0312/tool/tree/main/bestie/transvideo)。本 repo 舊版只作備援，不再更新字幕。
 
 ## GitHub Pages
 
 - 網頁集合：https://harrylin0312.github.io/tmp_pages/
+  （待更新）
 - 生物課程播放器：https://harrylin0312.github.io/tmp_pages/biology-player/
-- BESTie 觀看頁：https://harrylin0312.github.io/tmp_pages/bestie/
-
-透過 GitHub Pages 從 `main` 分支根目錄發布，推送後會自動更新。
