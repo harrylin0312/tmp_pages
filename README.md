@@ -2,11 +2,11 @@
 
 各類臨時網頁的共用專案，每個網頁獨立放在自己的子目錄中。
 
-儲存庫採底線命名法（snake_case）；`bestie/` 僅存放 BESTie 觀看頁。
+儲存庫採底線命名法（snake_case）。
 
 | 目錄 | 內容 |
 | --- | --- |
-| [TransVideo](https://harrylin0312.github.io/tool/bestie/transvideo/) | BESTie 繁體中文字幕播放器已遷至 tool/bestie/transvideo；[舊版備援](bestie/) |
+
 | [biology-player/](biology-player/) | 生物課程影片、繁體中文字幕、學習筆記與測驗 |
 
 在儲存庫根目錄執行 `python3 -m http.server 8765`，再開啟 http://localhost:8765/bestie/ 。
